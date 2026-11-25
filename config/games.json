@@ -1,23 +1,23 @@
 [
   {
     "id": "kpl2k", "name": "KPL 2K", "repo": "KQ-KUN/kpl2k",
-    "ref": "1d0c965f60d37f98164487bf2a3c0a557e649b1e",
+    "ref": "e2074730c499f6d3c7750db47a2ea177ffa19092",
     "path": "/kpl2k/", "category": "战队经营", "description": "平行时空战队经理",
     "accent": "red", "icon": "shared/kpl2k-mark.svg", "enabled": true,
     "build": { "type": "static", "output": "app", "test": ["node", "tools/verify_engine.js"] }
   },
   {
     "id": "guessing", "name": "KPL Guessing", "repo": "KQ-KUN/KPL-Guessing",
-    "ref": "2d3616a8ed8f19d550b19e6f1d898731929f0c51",
+    "ref": "6079760ae1a8a93e5c0c734732b28ac2c39a6155",
     "path": "/guessing/", "category": "人物竞猜", "description": "弗一把 · KPL天才 · 人物图鉴",
     "accent": "blue", "icon": "shared/guessing-mark.svg", "enabled": true,
     "build": { "type": "npm", "output": "dist", "args": ["--base=./"], "test": ["npm", "test"] }
   },
-  { "id": "link", "name": "KPL Link", "repo": "KQ-KUN/kpl-link", "ref": "0e8ef33766ee227f838bc905ed440700668f27f5", "path": "/link/", "category": "关系解谜", "description": "最短队友链 · KPL关系挑战", "accent": "purple", "icon": "shared/link-mark.svg", "enabled": true, "build": { "type": "npm", "output": "dist", "test": ["npm", "test"] } },
-  { "id": "merge", "name": "合成KPL", "repo": "KQ-KUN/kpl-merge", "ref": "a9b804754bf695240297df4eb882dd6eb85088a6", "path": "/merge/", "category": "战队合成", "description": "合成你的本命战队", "accent": "red", "icon": "shared/merge-mark.svg", "enabled": true, "build": { "type": "npm", "output": "dist", "test": ["npm", "test"] } },
+  { "id": "link", "name": "KPL Link", "repo": "KQ-KUN/kpl-link", "ref": "18ac00ae487a3c4284518417f185a8e43eea5450", "path": "/link/", "category": "关系解谜", "description": "最短队友链 · KPL关系挑战", "accent": "purple", "icon": "shared/link-mark.svg", "enabled": true, "build": { "type": "npm", "output": "dist", "test": ["npm", "test"] } },
+  { "id": "merge", "name": "合成KPL", "repo": "KQ-KUN/kpl-merge", "ref": "7995f6888e4a0f91f562a8b25830a8545fdda5a8", "path": "/merge/", "category": "战队合成", "description": "合成你的本命战队", "accent": "red", "icon": "shared/merge-mark.svg", "enabled": true, "build": { "type": "npm", "output": "dist", "test": ["npm", "test"] } },
   { "id": "timeline", "name": "KPL Timeline", "repo": "KQ-KUN/kpl-timeline", "path": "/timeline/", "category": "历史挑战", "description": "探索 KPL 赛事历史", "accent": "blue", "enabled": false },
   { "id": "grid", "name": "KPL Grid", "repo": "KQ-KUN/kpl-grid", "path": "/grid/", "category": "条件解谜", "description": "寻找符合条件的选手", "accent": "purple", "enabled": false },
   { "id": "draft", "name": "KPL Draft", "repo": "KQ-KUN/kpl-draft", "path": "/draft/", "category": "选秀", "description": "构建你的选秀阵容", "accent": "red", "enabled": false },
   { "id": "lineup", "name": "KPL Lineup", "repo": "KQ-KUN/kpl-lineup", "path": "/lineup/", "category": "阵容挑战", "description": "组合你的理想阵容", "accent": "blue", "enabled": false },
-  {"id": "coin", "name": "KPL Coin", "repo": "KQ-KUN/kpl-coin", "path": "/coin/", "category": "历史模拟", "description": "给你10,000枚硬币，重新走一遍KPL历史。", "accent": "red", "icon": "shared/coin-mark.svg", "ref": "215ea041adb9b6ae532b5fa0d4b72151fbf1e0d2", "enabled": true, "build": {"type": "npm", "output": "dist", "test": ["npm", "test"]}}
+  {"id": "coin", "name": "KPL Coin", "repo": "KQ-KUN/kpl-coin", "path": "/coin/", "category": "历史模拟", "description": "给你10,000枚硬币，重新走一遍KPL历史。", "accent": "red", "icon": "shared/coin-mark.svg", "ref": "53b25ae21f482f0c663bdfb77f6a832d0ecfb4bd", "enabled": true, "build": {"type": "npm", "output": "dist", "test": ["npm", "test"]}}
 ]
