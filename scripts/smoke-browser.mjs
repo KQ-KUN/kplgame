@@ -120,7 +120,7 @@ export async function smokeBrowser({origin='https://kplgame.cn',games,chromium:p
     for(const [id,resource,retry,ready] of [
       ['kpl2k','data/base.json','#core-load-retry','#btn-quick'],
       ['link','data/players.json','#retry-load','#game-content'],
-      ['coin','data/coin-official-v2.1.json','#reload','#team-grid button']
+      ['coin','data/coin-official-v2.2.json','#reload','#team-grid button']
     ]) {
       const game=entries.find(g=>g.id===id);if(!game)continue;
       const fault=await context.newPage();let fail=true;

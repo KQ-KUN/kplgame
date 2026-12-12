@@ -26,8 +26,8 @@ export const smokeContracts={
     ['release.json',d=>typeof d.build_id==='string' && typeof d.runtime_sha256==='string'],
     ['data/coin-ui-v1.json',d=>d.schema_version==='coin-ui-1.0.0' && rows(d,'matches') && Array.isArray(d.columns) && rows(d,'teams')],
     ['data/assets-manifest.json',d=>object(d.assets) && typeof d.canonical_ledger_sha256==='string'],
-    ['data/coin-official-v2.1.json',d=>d.schema_version==='coin-official-2.1.0' && rows(d,'matches') && Array.isArray(d.columns) && rows(d,'teams')],
-    ['data/official-manifest-v2.1.json',d=>d.schema_version==='coin-official-2.1.0' && typeof d.sha256==='string']
+    ['data/coin-official-v2.2.json',d=>d.schema_version==='coin-official-2.2.0' && rows(d,'matches') && Array.isArray(d.columns) && rows(d,'teams')],
+    ['data/official-manifest-v2.2.json',d=>d.schema_version==='coin-official-2.2.0' && typeof d.sha256==='string']
   ]}
 };
 
