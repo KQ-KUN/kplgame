@@ -29,3 +29,6 @@
 - `npm test` 为逻辑/安全/发布恢复和各游戏逻辑测试；`build` 执行各游戏构建、可用manifest核验、收集及静态资源验证；`test:browser` 只访问本地聚合，webdriver加网络屏障禁止真实统计。不要在同一build后重复validate而无新变化。
 - Coin统计已于2026-10-27获用户批准启用；页面/入口及八个固定行为名在coinEvents中，必须与独立源码、helper及生产端点一致，聚合构建检查不得跳过。各游戏完成事件必须在局/题/session边界去重，不由重绘或恢复触发。
 - `config/local-sources.json` 只做忽略的本地覆盖；不能把其构建报告称为注册表锁定版本或生产验收。
+
+## 双游戏接力
+本规划分支先读 [双游戏接力](docs/TWO_GAMES_HANDOFF.md) 与 [接入状态](docs/CONTINUATION_STATUS.md)。生产主分支不受规划分支改变；任何正式发布仍遵守原审批和发布规则。
